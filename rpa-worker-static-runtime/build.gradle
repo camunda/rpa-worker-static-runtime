@@ -48,7 +48,7 @@ tasks.register("buildRuntime", Exec) {
 			"--distpath", "dist"
 	]
 	
-	["robot", "robot.libraries", "Camunda", "Camunda.Browser", "Camunda.Excel"].each {
+	["robot", "robot.libraries", "Camunda", "Camunda.Browser", "Camunda.Excel", "selenium"].each {
 		cmd << "--collect-submodules"
 		cmd << it
 	}
