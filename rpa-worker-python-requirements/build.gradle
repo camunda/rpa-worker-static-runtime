@@ -6,6 +6,8 @@ tasks.register("prepareRequirementsFile") {
 	RegularFile destFile = project.layout.buildDirectory.file("resources/main/python/requirements.txt").get()
 	
 	inputs.file(sourceFile)
+	inputs.property("camundaUtilsVersion", camundaUtilsVersion)
+	inputs.property("camundaRpaVersion", camundaRpaVersion)
 	outputs.file(destFile)
 
 	java.nio.file.Path out = destFile.asFile.toPath()
@@ -31,4 +33,3 @@ publishing {
 		}
 	}
 }
-
